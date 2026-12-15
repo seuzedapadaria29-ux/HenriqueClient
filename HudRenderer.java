@@ -5,7 +5,6 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.FontRenderer;
 import net.minecraft.client.gui.Gui;
 import net.minecraft.client.renderer.GlStateManager;
-import net.minecraft.client.item.ItemStack;
 import net.minecraft.client.network.NetworkPlayerInfo;
 import net.minecraft.item.ItemStack;
 import net.minecraft.potion.PotionEffect;
@@ -302,4 +301,4 @@ public class HudRenderer {
         font.drawString(label, x + (label.length() == 1 ? 4 : 2),
                 y + 3, textColor, false);
     }
-}
+        }
